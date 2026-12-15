@@ -15,81 +15,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://dennhaxuong.thanhdatled.com/"},{"@type":"ListItem","position":2,"name":"Đèn highbay UFO","item":"https://dennhaxuong.thanhdatled.com/danh-muc/den-highbay-ufo/"}]}
 </script>
-<style>
-  :root { --brand-red:#d32f2f; --brand-blue:#0068ff; --text-dark:#222; --border:#e2e8f0; --radius:12px; }
-  * { margin:0; padding:0; box-sizing:border-box; }
-  html, body { overflow-x:hidden; max-width:100%; }
-  img { max-width:100%; }
-  body { font-family:'Segoe UI',Arial,sans-serif; color:var(--text-dark); background:#f4f6f9; line-height:1.6; padding-bottom:70px; }
-  a { text-decoration:none; color:var(--brand-blue); }
-  h1,h2,h3 { line-height:1.35; }
-
-  .site-header { position:sticky; top:0; z-index:1000; background:#fff; border-bottom:1px solid var(--border); padding:12px 24px; display:flex; align-items:center; justify-content:space-between; gap:16px; }
-  .site-header .logo { display:flex; align-items:center; gap:10px; flex-shrink:1; min-width:0; overflow:hidden; }
-  .site-header .logo img { height:44px; width:auto; object-fit:contain; flex-shrink:0; }
-  .site-header .logo .brand-name { font-size:18px; font-weight:800; color:#0f172a; letter-spacing:-0.3px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .site-header nav.desktop-nav { display:flex; gap:6px; font-weight:600; font-size:14.5px; align-items:center; flex-wrap:nowrap; white-space:nowrap; }
-  .site-header nav a { padding:8px 12px; border-radius:6px; color:#222; }
-  .site-header nav a:hover { background:#f4f6f9; }
-  .site-header .contact { display:flex; gap:12px; align-items:center; flex-shrink:0; }
-  .site-header .contact a { padding:8px 16px; border-radius:8px; font-weight:700; font-size:14px; display:flex; align-items:center; gap:6px; color:#fff; white-space:nowrap; }
-  .site-header .contact .hotline { background:var(--brand-red); }
-  .site-header .contact .zalo { background:var(--brand-blue); }
-
-  /* DROPDOWN "DANH MỤC SẢN PHẨM" TRÊN DESKTOP */
-  .nav-dropdown { position:relative; }
-  .nav-dropdown-trigger { cursor:pointer; padding:8px 12px; border-radius:6px; color:#222; font-weight:600; font-size:14.5px; display:inline-flex; align-items:center; gap:4px; }
-  .nav-dropdown-trigger:hover { background:#f4f6f9; }
-  .nav-dropdown-panel { display:none; flex-direction:column; position:absolute; top:100%; left:0; background:#fff; border:1px solid var(--border); border-radius:10px; box-shadow:0 10px 28px rgba(0,0,0,0.14); padding:8px; min-width:230px; max-height:70vh; overflow-y:auto; z-index:1001; }
-  .nav-dropdown-panel a { padding:9px 12px; border-radius:6px; font-size:14px; font-weight:600; color:#222; white-space:normal; }
-  .nav-dropdown-panel a:hover { background:#f4f6f9; }
-  .nav-dropdown:hover .nav-dropdown-panel,
-  .nav-dropdown:focus-within .nav-dropdown-panel { display:flex; }
-
-  /* CHATBOT NỔI GÓC PHẢI */
-  .floating-chatbot-btn { position:fixed; bottom:24px; right:24px; z-index:9998; background:linear-gradient(135deg,#0b1f3a,#1a5fa8); color:#fff; display:flex; align-items:center; gap:10px; padding:10px 18px 10px 10px; border-radius:50px; box-shadow:0 4px 20px rgba(0,0,0,0.25); text-decoration:none; font-weight:600; font-size:14px; border:1px solid rgba(255,204,0,0.4); }
-  .floating-chatbot-icon { width:36px; height:36px; background:#ffcc00; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:18px; color:#0b1f3a; }
-
-  /* THANH DI ĐỘNG DƯỚI CÙNG */
-  .mobile-cta-bar { display:none; position:fixed; bottom:0; left:0; right:0; background:#fff; border-top:1px solid var(--border); z-index:9999; padding:8px 10px; justify-content:space-around; align-items:center; box-shadow:0 -4px 12px rgba(0,0,0,0.1); }
-  .mobile-cta-bar a { flex:1; min-width:0; text-align:center; padding:10px 4px; border-radius:8px; font-weight:700; font-size:13.5px; color:#fff; margin:0 3px; display:flex; align-items:center; justify-content:center; gap:5px; text-decoration:none; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .mobile-cta-bar .m-zalo { background:#0068ff; }
-  .mobile-cta-bar .m-call { background:#d32f2f; }
-  .mobile-cta-bar .m-chat { background:#0b1f3a; color:#ffcc00; border:1px solid rgba(255,204,0,0.4); }
-
-  .menu-toggle { display:none; background:none; border:none; font-size:24px; line-height:1; cursor:pointer; color:#222; padding:4px 8px; }
-  .mobile-nav { display:none; flex-direction:column; background:#fff; border-bottom:1px solid var(--border); position:sticky; top:70px; z-index:999; }
-  .mobile-nav.open { display:flex; }
-  .mobile-nav a { padding:14px 20px; border-bottom:1px solid #f0f0f0; color:#222; font-weight:600; font-size:15px; }
-
-  @media (max-width:768px) {
-    .site-header nav.desktop-nav { display:none; }
-    .site-header .contact { display:none !important; }
-    .floating-chatbot-btn { display:none !important; }
-    .mobile-cta-bar { display:flex !important; }
-    .menu-toggle { display:block; }
-    .container { padding:16px 14px !important; }
-
-    /* FIX: footer không ép cột tối thiểu 250px làm tràn ngang trên điện thoại nhỏ */
-    .site-footer > div { grid-template-columns: 1fr !important; }
-  }
-  @media (min-width:769px) {
-    .mobile-nav { display:none !important; }
-  }
-  @media (min-width:769px) {
-    .mobile-cta-bar { display:none !important; }
-    .floating-chatbot-btn { display:flex !important; }
-  }
-
-  .breadcrumb { max-width:1200px; margin:16px auto 0; padding:0 20px; font-size:13.5px; color:#666; }
-  .breadcrumb a { color:#666; }
-  .container { max-width:1200px; margin:0 auto; padding:24px 20px; }
-
-  /* ICON MẠNG XÃ HỘI Ở FOOTER */
-  .footer-social { display:flex; gap:10px; margin-top:14px; }
-  .footer-social a { width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; font-size:16px; color:#fff; }
-  .footer-social a:hover { background:rgba(255,255,255,0.18); }
-  </style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://img.thanhdatshop.com"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/site.css?v=v2-2026-12-15-v3">
 </head>
 <body>
 
@@ -124,448 +50,1227 @@
   </nav>
 <div class="breadcrumb"><a href="https://dennhaxuong.thanhdatled.com/">Trang chủ</a> &raquo; Đèn highbay UFO</div>
 <div class="container">
-  <h1 style="margin-bottom:20px; font-size:22px;">Đèn highbay UFO</h1>
-  <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:20px;">
+  <h1 style="margin-bottom:10px; font-size:26px;">Đèn highbay UFO</h1>
+  <p style="color:#475569;max-width:820px">Đèn highbay UFO cho nhà xưởng</p>
+  <div class="category-tools"><input id="categorySearch" type="search" placeholder="Tìm theo tên, công suất, SKU..." aria-label="Tìm sản phẩm trong danh mục"></div>
+  <p style="color:#64748b;margin-bottom:14px">152 sản phẩm</p><div id="categoryGrid" class="card-grid" data-card-grid="24" data-search="categorySearch">
   <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-pl-tdl-ufom350-50w-chip-smd-2835-driver-donephilipsmeanwell/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-50w/den-nha-xuong-m3-ufo-oem-philips-50w-2.jpg" alt="Đèn Nhà Xưởng UFO M3 PL TDL-UFOM350 50W Chip SMD 2835 Driver Done/Philips/Meanwell" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 PL TDL-UFOM350 50W Chip SMD 2835 Driver Done/Philips/Meanwell</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-50w/den-nha-xuong-m3-ufo-oem-philips-50w-2.jpg" alt="Đèn Nhà Xưởng UFO M3 PL TDL-UFOM350 50W Chip SMD 2835 Driver Done/Philips/Meanwell - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>50W</span><span>TDL-UFOM350</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 PL TDL-UFOM350 50W Chip SMD 2835 Driver Done/Philips/Meanwell</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.610.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-pl-tdl-ufom3100-100w-chip-smd-2835-driver-donephilipsmeanwell/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-100w/den-nha-xuong-m3-ufo-oem-philips-100w-2.jpg" alt="Đèn Nhà Xưởng UFO M3 PL TDL-UFOM3100 100W Chip SMD 2835 Driver Done/Philips/Meanwell" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 PL TDL-UFOM3100 100W Chip SMD 2835 Driver Done/Philips/Meanwell</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-100w/den-nha-xuong-m3-ufo-oem-philips-100w-2.jpg" alt="Đèn Nhà Xưởng UFO M3 PL TDL-UFOM3100 100W Chip SMD 2835 Driver Done/Philips/Meanwell - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span><span>TDL-UFOM3100</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 PL TDL-UFOM3100 100W Chip SMD 2835 Driver Done/Philips/Meanwell</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.710.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-pl-tdl-ufom3150-150w-chip-smd-2835-driver-donephilipsmeanwell/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-150w/den-nha-xuong-m3-ufo-oem-philips-150w-2.jpg" alt="Đèn Nhà Xưởng UFO M3 PL TDL-UFOM3150 150W Chip SMD 2835 Driver Done/Philips/Meanwell" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 PL TDL-UFOM3150 150W Chip SMD 2835 Driver Done/Philips/Meanwell</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-150w/den-nha-xuong-m3-ufo-oem-philips-150w-2.jpg" alt="Đèn Nhà Xưởng UFO M3 PL TDL-UFOM3150 150W Chip SMD 2835 Driver Done/Philips/Meanwell - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span><span>TDL-UFOM3150</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 PL TDL-UFOM3150 150W Chip SMD 2835 Driver Done/Philips/Meanwell</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.340.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-pl-tdl-ufom3200-200w-chip-smd-2835-driver-donephilipsmeanwell/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-200w/den-nha-xuong-m3-ufo-oem-philips-200w-2.jpg" alt="Đèn Nhà Xưởng UFO M3 PL TDL-UFOM3200 200W Chip SMD 2835 Driver Done/Philips/Meanwell" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 PL TDL-UFOM3200 200W Chip SMD 2835 Driver Done/Philips/Meanwell</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-200w/den-nha-xuong-m3-ufo-oem-philips-200w-2.jpg" alt="Đèn Nhà Xưởng UFO M3 PL TDL-UFOM3200 200W Chip SMD 2835 Driver Done/Philips/Meanwell - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDL-UFOM3200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 PL TDL-UFOM3200 200W Chip SMD 2835 Driver Done/Philips/Meanwell</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.790.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-pl-tdl-ufom3250-250w-chip-smd-2835-driver-donephilipsmeanwell/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-250w/den-nha-xuong-m3-ufo-oem-philips-250w-2.jpg" alt="Đèn Nhà Xưởng UFO M3 PL TDL-UFOM3250 250W Chip SMD 2835 Driver Done/Philips/Meanwell" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 PL TDL-UFOM3250 250W Chip SMD 2835 Driver Done/Philips/Meanwell</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-250w/den-nha-xuong-m3-ufo-oem-philips-250w-2.jpg" alt="Đèn Nhà Xưởng UFO M3 PL TDL-UFOM3250 250W Chip SMD 2835 Driver Done/Philips/Meanwell - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>250W</span><span>TDL-UFOM3250</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 PL TDL-UFOM3250 250W Chip SMD 2835 Driver Done/Philips/Meanwell</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">4.090.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-pl-50w-tdl-ufom350/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-50w/den-nha-xuong-m3-ufo-oem-philips-50w-2.jpg" alt="Đèn nhà xưởng UFO M3 PL 50W (TDL-UFOM350)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn nhà xưởng UFO M3 PL 50W (TDL-UFOM350)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-50w/den-nha-xuong-m3-ufo-oem-philips-50w-2.jpg" alt="Đèn nhà xưởng UFO M3 PL 50W (TDL-UFOM350) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>50W</span><span>TDL-UFOM350</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn nhà xưởng UFO M3 PL 50W (TDL-UFOM350)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.610.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-pl-100w-tdl-ufom3100/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-100w/den-nha-xuong-m3-ufo-oem-philips-100w-2.jpg" alt="Đèn nhà xưởng UFO M3 PL 100W (TDL-UFOM3100)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn nhà xưởng UFO M3 PL 100W (TDL-UFOM3100)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-100w/den-nha-xuong-m3-ufo-oem-philips-100w-2.jpg" alt="Đèn nhà xưởng UFO M3 PL 100W (TDL-UFOM3100) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span><span>TDL-UFOM3100</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn nhà xưởng UFO M3 PL 100W (TDL-UFOM3100)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.710.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-pl-150w-tdl-ufom3150/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-150w/den-nha-xuong-m3-ufo-oem-philips-150w-2.jpg" alt="Đèn nhà xưởng UFO M3 PL 150W (TDL-UFOM3150)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn nhà xưởng UFO M3 PL 150W (TDL-UFOM3150)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-150w/den-nha-xuong-m3-ufo-oem-philips-150w-2.jpg" alt="Đèn nhà xưởng UFO M3 PL 150W (TDL-UFOM3150) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span><span>TDL-UFOM3150</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn nhà xưởng UFO M3 PL 150W (TDL-UFOM3150)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.340.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-pl-200w-tdl-ufom3200/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-200w/den-nha-xuong-m3-ufo-oem-philips-200w-2.jpg" alt="Đèn nhà xưởng UFO M3 PL 200W (TDL-UFOM3200)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn nhà xưởng UFO M3 PL 200W (TDL-UFOM3200)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-200w/den-nha-xuong-m3-ufo-oem-philips-200w-2.jpg" alt="Đèn nhà xưởng UFO M3 PL 200W (TDL-UFOM3200) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDL-UFOM3200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn nhà xưởng UFO M3 PL 200W (TDL-UFOM3200)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.790.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-pl-250w-tdl-ufom3250/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-250w/den-nha-xuong-m3-ufo-oem-philips-250w-2.jpg" alt="Đèn nhà xưởng UFO M3 PL 250W (TDL-UFOM3250)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn nhà xưởng UFO M3 PL 250W (TDL-UFOM3250)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-250w/den-nha-xuong-m3-ufo-oem-philips-250w-2.jpg" alt="Đèn nhà xưởng UFO M3 PL 250W (TDL-UFOM3250) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>250W</span><span>TDL-UFOM3250</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn nhà xưởng UFO M3 PL 250W (TDL-UFOM3250)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">4.090.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-50w-anh-sang-trang-6000k-tdl-ufom350-t/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-50w/den-xuong-m3-pl-50w-5.jpg" alt="Đèn UFO M3 PL 50W ánh sáng Trắng 6000K (TDL-UFOM350-T)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 50W ánh sáng Trắng 6000K (TDL-UFOM350-T)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-50w/den-xuong-m3-pl-50w-5.jpg" alt="Đèn UFO M3 PL 50W ánh sáng Trắng 6000K (TDL-UFOM350-T) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>50W</span><span>TDL-UFOM350-T</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 50W ánh sáng Trắng 6000K (TDL-UFOM350-T)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.610.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-50w-anh-sang-trung-tinh-4000k-tdl-ufom350-tt/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-100w/den-xuong-m3-pl-100w-5.jpg" alt="Đèn UFO M3 PL 50W ánh sáng Trung tính 4000K (TDL-UFOM350-TT)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 50W ánh sáng Trung tính 4000K (TDL-UFOM350-TT)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-100w/den-xuong-m3-pl-100w-5.jpg" alt="Đèn UFO M3 PL 50W ánh sáng Trung tính 4000K (TDL-UFOM350-TT) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>50W</span><span>TDL-UFOM350-TT</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 50W ánh sáng Trung tính 4000K (TDL-UFOM350-TT)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.710.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-50w-anh-sang-vang-3000k-tdl-ufom350-v/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-150w/den-xuong-m3-pl-150w-5.jpg" alt="Đèn UFO M3 PL 50W ánh sáng Vàng 3000K (TDL-UFOM350-V)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 50W ánh sáng Vàng 3000K (TDL-UFOM350-V)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-150w/den-xuong-m3-pl-150w-5.jpg" alt="Đèn UFO M3 PL 50W ánh sáng Vàng 3000K (TDL-UFOM350-V) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>50W</span><span>TDL-UFOM350-V</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 50W ánh sáng Vàng 3000K (TDL-UFOM350-V)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.340.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-100w-anh-sang-trang-6000k-tdl-ufom3100-t/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-200w/den-xuong-m3-pl-200w-5.jpg" alt="Đèn UFO M3 PL 100W ánh sáng Trắng 6000K (TDL-UFOM3100-T)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 100W ánh sáng Trắng 6000K (TDL-UFOM3100-T)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-200w/den-xuong-m3-pl-200w-5.jpg" alt="Đèn UFO M3 PL 100W ánh sáng Trắng 6000K (TDL-UFOM3100-T) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span><span>TDL-UFOM3100-T</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 100W ánh sáng Trắng 6000K (TDL-UFOM3100-T)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.790.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-100w-anh-sang-trung-tinh-4000k-tdl-ufom3100-tt/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-250w/den-xuong-m3-pl-250w-5.jpg" alt="Đèn UFO M3 PL 100W ánh sáng Trung tính 4000K (TDL-UFOM3100-TT)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 100W ánh sáng Trung tính 4000K (TDL-UFOM3100-TT)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-250w/den-xuong-m3-pl-250w-5.jpg" alt="Đèn UFO M3 PL 100W ánh sáng Trung tính 4000K (TDL-UFOM3100-TT) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span><span>TDL-UFOM3100-TT</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 100W ánh sáng Trung tính 4000K (TDL-UFOM3100-TT)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">4.090.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-100w-anh-sang-vang-3000k-tdl-ufom3100-v/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl-choa/den-xuong-m3-pl-choa-100w/den-xuong-m3-pl-choa-100w-dnxum3ntc-100-dx03s100-2.jpg" alt="Đèn UFO M3 PL 100W ánh sáng Vàng 3000K (TDL-UFOM3100-V)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 100W ánh sáng Vàng 3000K (TDL-UFOM3100-V)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl-choa/den-xuong-m3-pl-choa-100w/den-xuong-m3-pl-choa-100w-dnxum3ntc-100-dx03s100-2.jpg" alt="Đèn UFO M3 PL 100W ánh sáng Vàng 3000K (TDL-UFOM3100-V) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span><span>TDL-UFOM3100-V</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 100W ánh sáng Vàng 3000K (TDL-UFOM3100-V)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.610.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-150w-anh-sang-trang-6000k-tdl-ufom3150-t/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl-choa/den-xuong-m3-pl-choa-150w/den-xuong-m3-pl-choa-150w-dnxum3ntc-150-2.jpg" alt="Đèn UFO M3 PL 150W ánh sáng Trắng 6000K (TDL-UFOM3150-T)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 150W ánh sáng Trắng 6000K (TDL-UFOM3150-T)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl-choa/den-xuong-m3-pl-choa-150w/den-xuong-m3-pl-choa-150w-dnxum3ntc-150-2.jpg" alt="Đèn UFO M3 PL 150W ánh sáng Trắng 6000K (TDL-UFOM3150-T) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span><span>TDL-UFOM3150-T</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 150W ánh sáng Trắng 6000K (TDL-UFOM3150-T)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.710.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-150w-anh-sang-trung-tinh-4000k-tdl-ufom3150-tt/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl-choa/den-xuong-m3-pl-choa-200w/den-xuong-m3-pl-choa-200w-dnxum3ntc-200-dx03s200-1.jpg" alt="Đèn UFO M3 PL 150W ánh sáng Trung tính 4000K (TDL-UFOM3150-TT)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 150W ánh sáng Trung tính 4000K (TDL-UFOM3150-TT)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl-choa/den-xuong-m3-pl-choa-200w/den-xuong-m3-pl-choa-200w-dnxum3ntc-200-dx03s200-1.jpg" alt="Đèn UFO M3 PL 150W ánh sáng Trung tính 4000K (TDL-UFOM3150-TT) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span><span>TDL-UFOM3150-TT</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 150W ánh sáng Trung tính 4000K (TDL-UFOM3150-TT)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.340.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-150w-anh-sang-vang-3000k-tdl-ufom3150-v/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-50w/den-xuong-mong-mg-2.jpg" alt="Đèn UFO M3 PL 150W ánh sáng Vàng 3000K (TDL-UFOM3150-V)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 150W ánh sáng Vàng 3000K (TDL-UFOM3150-V)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-50w/den-xuong-mong-mg-2.jpg" alt="Đèn UFO M3 PL 150W ánh sáng Vàng 3000K (TDL-UFOM3150-V) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span><span>TDL-UFOM3150-V</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 150W ánh sáng Vàng 3000K (TDL-UFOM3150-V)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.790.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-200w-anh-sang-trang-6000k-tdl-ufom3200-t/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-100w/den-xuong-mong-mg-5.jpg" alt="Đèn UFO M3 PL 200W ánh sáng Trắng 6000K (TDL-UFOM3200-T)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 200W ánh sáng Trắng 6000K (TDL-UFOM3200-T)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-100w/den-xuong-mong-mg-5.jpg" alt="Đèn UFO M3 PL 200W ánh sáng Trắng 6000K (TDL-UFOM3200-T) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDL-UFOM3200-T</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 200W ánh sáng Trắng 6000K (TDL-UFOM3200-T)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">4.090.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-200w-anh-sang-trung-tinh-4000k-tdl-ufom3200-tt/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-150w/den-xuong-mong-mg-1.jpg" alt="Đèn UFO M3 PL 200W ánh sáng Trung tính 4000K (TDL-UFOM3200-TT)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 200W ánh sáng Trung tính 4000K (TDL-UFOM3200-TT)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-150w/den-xuong-mong-mg-1.jpg" alt="Đèn UFO M3 PL 200W ánh sáng Trung tính 4000K (TDL-UFOM3200-TT) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDL-UFOM3200-TT</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 200W ánh sáng Trung tính 4000K (TDL-UFOM3200-TT)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.610.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-200w-anh-sang-vang-3000k-tdl-ufom3200-v/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-200w/den-xuong-mong-mg-10.jpg" alt="Đèn UFO M3 PL 200W ánh sáng Vàng 3000K (TDL-UFOM3200-V)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 200W ánh sáng Vàng 3000K (TDL-UFOM3200-V)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-200w/den-xuong-mong-mg-10.jpg" alt="Đèn UFO M3 PL 200W ánh sáng Vàng 3000K (TDL-UFOM3200-V) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDL-UFOM3200-V</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 200W ánh sáng Vàng 3000K (TDL-UFOM3200-V)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.710.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-250w-anh-sang-trang-6000k-tdl-ufom3250-t/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-ufo-m3/den-xuong-ufo-m3-den-xuong-m3-100w/den-xuong-ufo-m3-den-xuong-m3-100w-1.jpg" alt="Đèn UFO M3 PL 250W ánh sáng Trắng 6000K (TDL-UFOM3250-T)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 250W ánh sáng Trắng 6000K (TDL-UFOM3250-T)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-ufo-m3/den-xuong-ufo-m3-den-xuong-m3-100w/den-xuong-ufo-m3-den-xuong-m3-100w-1.jpg" alt="Đèn UFO M3 PL 250W ánh sáng Trắng 6000K (TDL-UFOM3250-T) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>250W</span><span>TDL-UFOM3250-T</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 250W ánh sáng Trắng 6000K (TDL-UFOM3250-T)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.340.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-250w-anh-sang-trung-tinh-4000k-tdl-ufom3250-tt/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-ufo-m3/den-xuong-ufo-m3-den-xuong-ufo-m3-150w/den-xuong-ufo-m3-den-xuong-ufo-m3-150w-1.jpg" alt="Đèn UFO M3 PL 250W ánh sáng Trung tính 4000K (TDL-UFOM3250-TT)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 250W ánh sáng Trung tính 4000K (TDL-UFOM3250-TT)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-ufo-m3/den-xuong-ufo-m3-den-xuong-ufo-m3-150w/den-xuong-ufo-m3-den-xuong-ufo-m3-150w-1.jpg" alt="Đèn UFO M3 PL 250W ánh sáng Trung tính 4000K (TDL-UFOM3250-TT) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>250W</span><span>TDL-UFOM3250-TT</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 250W ánh sáng Trung tính 4000K (TDL-UFOM3250-TT)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.790.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-250w-anh-sang-vang-3000k-tdl-ufom3250-v/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-ufo-m3/den-xuong-ufo-m3-den-xuong-ufo-m3-200w/den-xuong-ufo-m3-den-xuong-ufo-m3-200w-1.jpg" alt="Đèn UFO M3 PL 250W ánh sáng Vàng 3000K (TDL-UFOM3250-V)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 250W ánh sáng Vàng 3000K (TDL-UFOM3250-V)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-ufo-m3/den-xuong-ufo-m3-den-xuong-ufo-m3-200w/den-xuong-ufo-m3-den-xuong-ufo-m3-200w-1.jpg" alt="Đèn UFO M3 PL 250W ánh sáng Vàng 3000K (TDL-UFOM3250-V) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>250W</span><span>TDL-UFOM3250-V</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 250W ánh sáng Vàng 3000K (TDL-UFOM3250-V)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">4.090.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-50w-driver-done-tdl-ufom350-done/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-50w/den-nha-xuong-m3-ufo-oem-philips-50w-2.jpg" alt="Đèn UFO M3 PL 50W driver Done (TDL-UFOM350-DONE)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 50W driver Done (TDL-UFOM350-DONE)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-50w/den-nha-xuong-m3-ufo-oem-philips-50w-2.jpg" alt="Đèn UFO M3 PL 50W driver Done (TDL-UFOM350-DONE) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>50W</span><span>TDL-UFOM350-DONE</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 50W driver Done (TDL-UFOM350-DONE)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.610.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-50w-driver-philips-tdl-ufom350-philips/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-100w/den-nha-xuong-m3-ufo-oem-philips-100w-2.jpg" alt="Đèn UFO M3 PL 50W driver Philips (TDL-UFOM350-PHILIPS)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 50W driver Philips (TDL-UFOM350-PHILIPS)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-100w/den-nha-xuong-m3-ufo-oem-philips-100w-2.jpg" alt="Đèn UFO M3 PL 50W driver Philips (TDL-UFOM350-PHILIPS) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>50W</span><span>TDL-UFOM350-PHILIPS</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 50W driver Philips (TDL-UFOM350-PHILIPS)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.710.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-50w-driver-meanwell-tdl-ufom350-meanwell/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-150w/den-nha-xuong-m3-ufo-oem-philips-150w-2.jpg" alt="Đèn UFO M3 PL 50W driver Meanwell (TDL-UFOM350-MEANWELL)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 50W driver Meanwell (TDL-UFOM350-MEANWELL)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-150w/den-nha-xuong-m3-ufo-oem-philips-150w-2.jpg" alt="Đèn UFO M3 PL 50W driver Meanwell (TDL-UFOM350-MEANWELL) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>50W</span><span>TDL-UFOM350-MEANWELL</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 50W driver Meanwell (TDL-UFOM350-MEANWELL)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.340.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-50w-driver-inventronics-tdl-ufom350-inventronics/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-200w/den-nha-xuong-m3-ufo-oem-philips-200w-2.jpg" alt="Đèn UFO M3 PL 50W driver Inventronics (TDL-UFOM350-INVENTRONICS)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 50W driver Inventronics (TDL-UFOM350-INVENTRONICS)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-200w/den-nha-xuong-m3-ufo-oem-philips-200w-2.jpg" alt="Đèn UFO M3 PL 50W driver Inventronics (TDL-UFOM350-INVENTRONICS) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>50W</span><span>TDL-UFOM350-INVENTRONICS</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 50W driver Inventronics (TDL-UFOM350-INVENTRONICS)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.790.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-100w-driver-done-tdl-ufom3100-done/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-250w/den-nha-xuong-m3-ufo-oem-philips-250w-2.jpg" alt="Đèn UFO M3 PL 100W driver Done (TDL-UFOM3100-DONE)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 100W driver Done (TDL-UFOM3100-DONE)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-250w/den-nha-xuong-m3-ufo-oem-philips-250w-2.jpg" alt="Đèn UFO M3 PL 100W driver Done (TDL-UFOM3100-DONE) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span><span>TDL-UFOM3100-DONE</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 100W driver Done (TDL-UFOM3100-DONE)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">4.090.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-100w-driver-philips-tdl-ufom3100-philips/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-50w/den-xuong-m3-pl-50w-5.jpg" alt="Đèn UFO M3 PL 100W driver Philips (TDL-UFOM3100-PHILIPS)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 100W driver Philips (TDL-UFOM3100-PHILIPS)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-50w/den-xuong-m3-pl-50w-5.jpg" alt="Đèn UFO M3 PL 100W driver Philips (TDL-UFOM3100-PHILIPS) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span><span>TDL-UFOM3100-PHILIPS</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 100W driver Philips (TDL-UFOM3100-PHILIPS)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.610.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-100w-driver-meanwell-tdl-ufom3100-meanwell/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-100w/den-xuong-m3-pl-100w-5.jpg" alt="Đèn UFO M3 PL 100W driver Meanwell (TDL-UFOM3100-MEANWELL)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 100W driver Meanwell (TDL-UFOM3100-MEANWELL)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-100w/den-xuong-m3-pl-100w-5.jpg" alt="Đèn UFO M3 PL 100W driver Meanwell (TDL-UFOM3100-MEANWELL) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span><span>TDL-UFOM3100-MEANWELL</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 100W driver Meanwell (TDL-UFOM3100-MEANWELL)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.710.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-100w-driver-inventronics-tdl-ufom3100-inventronics/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-150w/den-xuong-m3-pl-150w-5.jpg" alt="Đèn UFO M3 PL 100W driver Inventronics (TDL-UFOM3100-INVENTRONICS)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 100W driver Inventronics (TDL-UFOM3100-INVENTRONICS)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-150w/den-xuong-m3-pl-150w-5.jpg" alt="Đèn UFO M3 PL 100W driver Inventronics (TDL-UFOM3100-INVENTRONICS) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span><span>TDL-UFOM3100-INVENTRONICS</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 100W driver Inventronics (TDL-UFOM3100-INVENTRONICS)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.340.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-150w-driver-done-tdl-ufom3150-done/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-200w/den-xuong-m3-pl-200w-5.jpg" alt="Đèn UFO M3 PL 150W driver Done (TDL-UFOM3150-DONE)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 150W driver Done (TDL-UFOM3150-DONE)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-200w/den-xuong-m3-pl-200w-5.jpg" alt="Đèn UFO M3 PL 150W driver Done (TDL-UFOM3150-DONE) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span><span>TDL-UFOM3150-DONE</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 150W driver Done (TDL-UFOM3150-DONE)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.790.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-150w-driver-philips-tdl-ufom3150-philips/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-250w/den-xuong-m3-pl-250w-5.jpg" alt="Đèn UFO M3 PL 150W driver Philips (TDL-UFOM3150-PHILIPS)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 150W driver Philips (TDL-UFOM3150-PHILIPS)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-250w/den-xuong-m3-pl-250w-5.jpg" alt="Đèn UFO M3 PL 150W driver Philips (TDL-UFOM3150-PHILIPS) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span><span>TDL-UFOM3150-PHILIPS</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 150W driver Philips (TDL-UFOM3150-PHILIPS)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">4.090.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-150w-driver-meanwell-tdl-ufom3150-meanwell/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl-choa/den-xuong-m3-pl-choa-100w/den-xuong-m3-pl-choa-100w-dnxum3ntc-100-dx03s100-2.jpg" alt="Đèn UFO M3 PL 150W driver Meanwell (TDL-UFOM3150-MEANWELL)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 150W driver Meanwell (TDL-UFOM3150-MEANWELL)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl-choa/den-xuong-m3-pl-choa-100w/den-xuong-m3-pl-choa-100w-dnxum3ntc-100-dx03s100-2.jpg" alt="Đèn UFO M3 PL 150W driver Meanwell (TDL-UFOM3150-MEANWELL) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span><span>TDL-UFOM3150-MEANWELL</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 150W driver Meanwell (TDL-UFOM3150-MEANWELL)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.610.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-150w-driver-inventronics-tdl-ufom3150-inventronics/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl-choa/den-xuong-m3-pl-choa-150w/den-xuong-m3-pl-choa-150w-dnxum3ntc-150-2.jpg" alt="Đèn UFO M3 PL 150W driver Inventronics (TDL-UFOM3150-INVENTRONICS)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 150W driver Inventronics (TDL-UFOM3150-INVENTRONICS)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl-choa/den-xuong-m3-pl-choa-150w/den-xuong-m3-pl-choa-150w-dnxum3ntc-150-2.jpg" alt="Đèn UFO M3 PL 150W driver Inventronics (TDL-UFOM3150-INVENTRONICS) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span><span>TDL-UFOM3150-INVENTRONICS</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 150W driver Inventronics (TDL-UFOM3150-INVENTRONICS)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.710.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-200w-driver-done-tdl-ufom3200-done/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl-choa/den-xuong-m3-pl-choa-200w/den-xuong-m3-pl-choa-200w-dnxum3ntc-200-dx03s200-1.jpg" alt="Đèn UFO M3 PL 200W driver Done (TDL-UFOM3200-DONE)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 200W driver Done (TDL-UFOM3200-DONE)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl-choa/den-xuong-m3-pl-choa-200w/den-xuong-m3-pl-choa-200w-dnxum3ntc-200-dx03s200-1.jpg" alt="Đèn UFO M3 PL 200W driver Done (TDL-UFOM3200-DONE) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDL-UFOM3200-DONE</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 200W driver Done (TDL-UFOM3200-DONE)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.340.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-200w-driver-philips-tdl-ufom3200-philips/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-50w/den-xuong-mong-mg-2.jpg" alt="Đèn UFO M3 PL 200W driver Philips (TDL-UFOM3200-PHILIPS)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 200W driver Philips (TDL-UFOM3200-PHILIPS)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-50w/den-xuong-mong-mg-2.jpg" alt="Đèn UFO M3 PL 200W driver Philips (TDL-UFOM3200-PHILIPS) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDL-UFOM3200-PHILIPS</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 200W driver Philips (TDL-UFOM3200-PHILIPS)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.790.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-200w-driver-meanwell-tdl-ufom3200-meanwell/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-100w/den-xuong-mong-mg-5.jpg" alt="Đèn UFO M3 PL 200W driver Meanwell (TDL-UFOM3200-MEANWELL)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 200W driver Meanwell (TDL-UFOM3200-MEANWELL)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-100w/den-xuong-mong-mg-5.jpg" alt="Đèn UFO M3 PL 200W driver Meanwell (TDL-UFOM3200-MEANWELL) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDL-UFOM3200-MEANWELL</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 200W driver Meanwell (TDL-UFOM3200-MEANWELL)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">4.090.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-200w-driver-inventronics-tdl-ufom3200-inventronics/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-150w/den-xuong-mong-mg-1.jpg" alt="Đèn UFO M3 PL 200W driver Inventronics (TDL-UFOM3200-INVENTRONICS)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 200W driver Inventronics (TDL-UFOM3200-INVENTRONICS)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-150w/den-xuong-mong-mg-1.jpg" alt="Đèn UFO M3 PL 200W driver Inventronics (TDL-UFOM3200-INVENTRONICS) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDL-UFOM3200-INVENTRONICS</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 200W driver Inventronics (TDL-UFOM3200-INVENTRONICS)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.610.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-250w-driver-done-tdl-ufom3250-done/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-200w/den-xuong-mong-mg-10.jpg" alt="Đèn UFO M3 PL 250W driver Done (TDL-UFOM3250-DONE)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 250W driver Done (TDL-UFOM3250-DONE)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-200w/den-xuong-mong-mg-10.jpg" alt="Đèn UFO M3 PL 250W driver Done (TDL-UFOM3250-DONE) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>250W</span><span>TDL-UFOM3250-DONE</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 250W driver Done (TDL-UFOM3250-DONE)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.710.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-250w-driver-philips-tdl-ufom3250-philips/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-ufo-m3/den-xuong-ufo-m3-den-xuong-m3-100w/den-xuong-ufo-m3-den-xuong-m3-100w-1.jpg" alt="Đèn UFO M3 PL 250W driver Philips (TDL-UFOM3250-PHILIPS)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 250W driver Philips (TDL-UFOM3250-PHILIPS)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-ufo-m3/den-xuong-ufo-m3-den-xuong-m3-100w/den-xuong-ufo-m3-den-xuong-m3-100w-1.jpg" alt="Đèn UFO M3 PL 250W driver Philips (TDL-UFOM3250-PHILIPS) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>250W</span><span>TDL-UFOM3250-PHILIPS</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 250W driver Philips (TDL-UFOM3250-PHILIPS)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.340.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-250w-driver-meanwell-tdl-ufom3250-meanwell/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-ufo-m3/den-xuong-ufo-m3-den-xuong-ufo-m3-150w/den-xuong-ufo-m3-den-xuong-ufo-m3-150w-1.jpg" alt="Đèn UFO M3 PL 250W driver Meanwell (TDL-UFOM3250-MEANWELL)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 250W driver Meanwell (TDL-UFOM3250-MEANWELL)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-ufo-m3/den-xuong-ufo-m3-den-xuong-ufo-m3-150w/den-xuong-ufo-m3-den-xuong-ufo-m3-150w-1.jpg" alt="Đèn UFO M3 PL 250W driver Meanwell (TDL-UFOM3250-MEANWELL) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>250W</span><span>TDL-UFOM3250-MEANWELL</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 250W driver Meanwell (TDL-UFOM3250-MEANWELL)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.790.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-250w-driver-inventronics-tdl-ufom3250-inventronics/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-ufo-m3/den-xuong-ufo-m3-den-xuong-ufo-m3-200w/den-xuong-ufo-m3-den-xuong-ufo-m3-200w-1.jpg" alt="Đèn UFO M3 PL 250W driver Inventronics (TDL-UFOM3250-INVENTRONICS)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 250W driver Inventronics (TDL-UFOM3250-INVENTRONICS)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-ufo-m3/den-xuong-ufo-m3-den-xuong-ufo-m3-200w/den-xuong-ufo-m3-den-xuong-ufo-m3-200w-1.jpg" alt="Đèn UFO M3 PL 250W driver Inventronics (TDL-UFOM3250-INVENTRONICS) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>250W</span><span>TDL-UFOM3250-INVENTRONICS</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 250W driver Inventronics (TDL-UFOM3250-INVENTRONICS)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">4.090.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-50w-cho-xuong-dong-goi-tdl-ufom350-xuongdonggoi/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-50w/den-nha-xuong-m3-ufo-oem-philips-50w-2.jpg" alt="Đèn UFO M3 PL 50W cho xưởng đóng gói (TDL-UFOM350-XUONGDONGGOI)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 50W cho xưởng đóng gói (TDL-UFOM350-XUONGDONGGOI)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-50w/den-nha-xuong-m3-ufo-oem-philips-50w-2.jpg" alt="Đèn UFO M3 PL 50W cho xưởng đóng gói (TDL-UFOM350-XUONGDONGGOI) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>50W</span><span>TDL-UFOM350-XUONGDONGGOI</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 50W cho xưởng đóng gói (TDL-UFOM350-XUONGDONGGOI)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.610.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-50w-cho-nha-xuong-thap-tdl-ufom350-xuongthap/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-100w/den-nha-xuong-m3-ufo-oem-philips-100w-2.jpg" alt="Đèn UFO M3 PL 50W cho nhà xưởng thấp (TDL-UFOM350-XUONGTHAP)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 50W cho nhà xưởng thấp (TDL-UFOM350-XUONGTHAP)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-100w/den-nha-xuong-m3-ufo-oem-philips-100w-2.jpg" alt="Đèn UFO M3 PL 50W cho nhà xưởng thấp (TDL-UFOM350-XUONGTHAP) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>50W</span><span>TDL-UFOM350-XUONGTHAP</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 50W cho nhà xưởng thấp (TDL-UFOM350-XUONGTHAP)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.710.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-100w-cho-nha-kho-tdl-ufom3100-nhakho/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-150w/den-nha-xuong-m3-ufo-oem-philips-150w-2.jpg" alt="Đèn UFO M3 PL 100W cho nhà kho (TDL-UFOM3100-NHAKHO)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 100W cho nhà kho (TDL-UFOM3100-NHAKHO)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-150w/den-nha-xuong-m3-ufo-oem-philips-150w-2.jpg" alt="Đèn UFO M3 PL 100W cho nhà kho (TDL-UFOM3100-NHAKHO) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span><span>TDL-UFOM3100-NHAKHO</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 100W cho nhà kho (TDL-UFOM3100-NHAKHO)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.340.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-100w-cho-xuong-go-noi-that-tdl-ufom3100-xuonggo/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-200w/den-nha-xuong-m3-ufo-oem-philips-200w-2.jpg" alt="Đèn UFO M3 PL 100W cho xưởng gỗ, nội thất (TDL-UFOM3100-XUONGGO)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 100W cho xưởng gỗ, nội thất (TDL-UFOM3100-XUONGGO)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-200w/den-nha-xuong-m3-ufo-oem-philips-200w-2.jpg" alt="Đèn UFO M3 PL 100W cho xưởng gỗ, nội thất (TDL-UFOM3100-XUONGGO) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span><span>TDL-UFOM3100-XUONGGO</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 100W cho xưởng gỗ, nội thất (TDL-UFOM3100-XUONGGO)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.790.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-150w-cho-xuong-may-cong-nghiep-tdl-ufom3150-xuongmay/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-250w/den-nha-xuong-m3-ufo-oem-philips-250w-2.jpg" alt="Đèn UFO M3 PL 150W cho xưởng may công nghiệp (TDL-UFOM3150-XUONGMAY)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 150W cho xưởng may công nghiệp (TDL-UFOM3150-XUONGMAY)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-250w/den-nha-xuong-m3-ufo-oem-philips-250w-2.jpg" alt="Đèn UFO M3 PL 150W cho xưởng may công nghiệp (TDL-UFOM3150-XUONGMAY) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span><span>TDL-UFOM3150-XUONGMAY</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 150W cho xưởng may công nghiệp (TDL-UFOM3150-XUONGMAY)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">4.090.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-150w-cho-nha-xuong-san-xuat-tdl-ufom3150-xuongsx/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-50w/den-xuong-m3-pl-50w-5.jpg" alt="Đèn UFO M3 PL 150W cho nhà xưởng sản xuất (TDL-UFOM3150-XUONGSX)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 150W cho nhà xưởng sản xuất (TDL-UFOM3150-XUONGSX)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-50w/den-xuong-m3-pl-50w-5.jpg" alt="Đèn UFO M3 PL 150W cho nhà xưởng sản xuất (TDL-UFOM3150-XUONGSX) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span><span>TDL-UFOM3150-XUONGSX</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 150W cho nhà xưởng sản xuất (TDL-UFOM3150-XUONGSX)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.610.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-200w-cho-xuong-co-khi-tdl-ufom3200-xuongcokhi/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-100w/den-xuong-m3-pl-100w-5.jpg" alt="Đèn UFO M3 PL 200W cho xưởng cơ khí (TDL-UFOM3200-XUONGCOKHI)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 200W cho xưởng cơ khí (TDL-UFOM3200-XUONGCOKHI)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-100w/den-xuong-m3-pl-100w-5.jpg" alt="Đèn UFO M3 PL 200W cho xưởng cơ khí (TDL-UFOM3200-XUONGCOKHI) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDL-UFOM3200-XUONGCOKHI</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 200W cho xưởng cơ khí (TDL-UFOM3200-XUONGCOKHI)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.710.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-200w-cho-nha-may-che-bien-tdl-ufom3200-nhamay/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-150w/den-xuong-m3-pl-150w-5.jpg" alt="Đèn UFO M3 PL 200W cho nhà máy chế biến (TDL-UFOM3200-NHAMAY)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 200W cho nhà máy chế biến (TDL-UFOM3200-NHAMAY)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-150w/den-xuong-m3-pl-150w-5.jpg" alt="Đèn UFO M3 PL 200W cho nhà máy chế biến (TDL-UFOM3200-NHAMAY) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDL-UFOM3200-NHAMAY</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 200W cho nhà máy chế biến (TDL-UFOM3200-NHAMAY)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.340.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-250w-cho-kho-logistics-tdl-ufom3250-logistics/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-200w/den-xuong-m3-pl-200w-5.jpg" alt="Đèn UFO M3 PL 250W cho kho logistics (TDL-UFOM3250-LOGISTICS)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 250W cho kho logistics (TDL-UFOM3250-LOGISTICS)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-200w/den-xuong-m3-pl-200w-5.jpg" alt="Đèn UFO M3 PL 250W cho kho logistics (TDL-UFOM3250-LOGISTICS) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>250W</span><span>TDL-UFOM3250-LOGISTICS</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 250W cho kho logistics (TDL-UFOM3250-LOGISTICS)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.790.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-ufo-m3-pl-250w-cho-nha-xuong-tran-cao-tdl-ufom3250-trancao/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-250w/den-xuong-m3-pl-250w-5.jpg" alt="Đèn UFO M3 PL 250W cho nhà xưởng trần cao (TDL-UFOM3250-TRANCAO)" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 250W cho nhà xưởng trần cao (TDL-UFOM3250-TRANCAO)</h3>
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-250w/den-xuong-m3-pl-250w-5.jpg" alt="Đèn UFO M3 PL 250W cho nhà xưởng trần cao (TDL-UFOM3250-TRANCAO) - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>250W</span><span>TDL-UFOM3250-TRANCAO</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 PL 250W cho nhà xưởng trần cao (TDL-UFOM3250-TRANCAO)</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">4.090.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
-  </a></div>
+  </a>
+  <a class="product-card" href="/san-pham/den-nha-xuong-ufo-100w-m3-led-smd-2835-chieu-sang-nha-may/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-50w/den-nha-xuong-m3-ufo-oem-philips-50w-2.jpg" alt="Đèn Nhà Xưởng UFO 100W M3 LED SMD 2835 Chiếu Sáng Nhà Máy - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO 100W M3 LED SMD 2835 Chiếu Sáng Nhà Máy</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-nha-xuong-ufo-150w-m3-led-smd-2835-cong-suat-cao/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-100w/den-nha-xuong-m3-ufo-oem-philips-100w-2.jpg" alt="Đèn Nhà Xưởng UFO 150W M3 LED SMD 2835 Công Suất Cao - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO 150W M3 LED SMD 2835 Công Suất Cao</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-nha-xuong-ufo-200w-m3-led-smd-2835-chieu-sang-nha-kho/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-150w/den-nha-xuong-m3-ufo-oem-philips-150w-2.jpg" alt="Đèn Nhà Xưởng UFO 200W M3 LED SMD 2835 Chiếu Sáng Nhà Kho - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO 200W M3 LED SMD 2835 Chiếu Sáng Nhà Kho</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-100w-thanh-dat-led-dung-cho-nha-xuong-va-kho-hang/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-200w/den-nha-xuong-m3-ufo-oem-philips-200w-2.jpg" alt="Đèn UFO M3 100W Thành Đạt LED Dùng Cho Nhà Xưởng Và Kho Hàng - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 100W Thành Đạt LED Dùng Cho Nhà Xưởng Và Kho Hàng</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-150w-chieu-sang-nha-may-san-xuat-cong-nghiep/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-250w/den-nha-xuong-m3-ufo-oem-philips-250w-2.jpg" alt="Đèn UFO M3 150W Chiếu Sáng Nhà Máy Sản Xuất Công Nghiệp - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 150W Chiếu Sáng Nhà Máy Sản Xuất Công Nghiệp</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-200w-lap-dat-nha-xuong-tran-cao/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-50w/den-xuong-m3-pl-50w-5.jpg" alt="Đèn UFO M3 200W Lắp Đặt Nhà Xưởng Trần Cao - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 200W Lắp Đặt Nhà Xưởng Trần Cao</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-led-nha-xuong-ufo-m3-100w-anh-sang-trang-6000k/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-100w/den-xuong-m3-pl-100w-5.jpg" alt="Đèn LED Nhà Xưởng UFO M3 100W Ánh Sáng Trắng 6000K - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Nhà Xưởng UFO M3 100W Ánh Sáng Trắng 6000K</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-led-nha-xuong-ufo-m3-150w-anh-sang-trung-tinh-4000k/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-150w/den-xuong-m3-pl-150w-5.jpg" alt="Đèn LED Nhà Xưởng UFO M3 150W Ánh Sáng Trung Tính 4000K - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Nhà Xưởng UFO M3 150W Ánh Sáng Trung Tính 4000K</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-led-nha-xuong-ufo-m3-200w-anh-sang-vang-3000k/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-200w/den-xuong-m3-pl-200w-5.jpg" alt="Đèn LED Nhà Xưởng UFO M3 200W Ánh Sáng Vàng 3000K - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Nhà Xưởng UFO M3 200W Ánh Sáng Vàng 3000K</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-100w-150w-200w-smd-2835-san-xuat-tai-viet-nam/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-250w/den-xuong-m3-pl-250w-5.jpg" alt="Đèn UFO M3 100W 150W 200W SMD 2835 Sản Xuất Tại Việt Nam - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 100W 150W 200W SMD 2835 Sản Xuất Tại Việt Nam</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/bao-gia-den-nha-xuong-ufo-m3-100w-moi-nhat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl-choa/den-xuong-m3-pl-choa-100w/den-xuong-m3-pl-choa-100w-dnxum3ntc-100-dx03s100-2.jpg" alt="Báo Giá Đèn Nhà Xưởng UFO M3 100W Mới Nhất - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Báo Giá Đèn Nhà Xưởng UFO M3 100W Mới Nhất</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/bao-gia-den-nha-xuong-ufo-m3-150w-chinh-xac-theo-cau-hinh/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl-choa/den-xuong-m3-pl-choa-150w/den-xuong-m3-pl-choa-150w-dnxum3ntc-150-2.jpg" alt="Báo Giá Đèn Nhà Xưởng UFO M3 150W Chính Xác Theo Cấu Hình - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Báo Giá Đèn Nhà Xưởng UFO M3 150W Chính Xác Theo Cấu Hình</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/bao-gia-den-nha-xuong-ufo-m3-200w-cho-nha-may-va-nha-kho/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl-choa/den-xuong-m3-pl-choa-200w/den-xuong-m3-pl-choa-200w-dnxum3ntc-200-dx03s200-1.jpg" alt="Báo Giá Đèn Nhà Xưởng UFO M3 200W Cho Nhà Máy Và Nhà Kho - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Báo Giá Đèn Nhà Xưởng UFO M3 200W Cho Nhà Máy Và Nhà Kho</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/gia-den-ufo-m3-100w-dung-cho-xuong-co-khi-va-xuong-san-xuat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-50w/den-xuong-mong-mg-2.jpg" alt="Giá Đèn UFO M3 100W Dùng Cho Xưởng Cơ Khí Và Xưởng Sản Xuất - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Giá Đèn UFO M3 100W Dùng Cho Xưởng Cơ Khí Và Xưởng Sản Xuất</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/gia-den-ufo-m3-150w-chieu-sang-kho-hang-cong-nghiep/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-100w/den-xuong-mong-mg-5.jpg" alt="Giá Đèn UFO M3 150W Chiếu Sáng Kho Hàng Công Nghiệp - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Giá Đèn UFO M3 150W Chiếu Sáng Kho Hàng Công Nghiệp</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/gia-den-ufo-m3-200w-lap-dat-nha-xuong-tran-cao/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-150w/den-xuong-mong-mg-1.jpg" alt="Giá Đèn UFO M3 200W Lắp Đặt Nhà Xưởng Trần Cao - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Giá Đèn UFO M3 200W Lắp Đặt Nhà Xưởng Trần Cao</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-100w-tiet-kiem-dien-cho-kho-san-xuat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-200w/den-xuong-mong-mg-10.jpg" alt="Đèn Nhà Xưởng UFO M3 100W Tiết Kiệm Điện Cho Kho Sản Xuất - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 100W Tiết Kiệm Điện Cho Kho Sản Xuất</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-150w-chieu-sang-khu-vuc-gia-cong/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-ufo-m3/den-xuong-ufo-m3-den-xuong-m3-100w/den-xuong-ufo-m3-den-xuong-m3-100w-1.jpg" alt="Đèn Nhà Xưởng UFO M3 150W Chiếu Sáng Khu Vực Gia Công - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 150W Chiếu Sáng Khu Vực Gia Công</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-200w-cho-xuong-may-va-nha-may/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-ufo-m3/den-xuong-ufo-m3-den-xuong-ufo-m3-150w/den-xuong-ufo-m3-den-xuong-ufo-m3-150w-1.jpg" alt="Đèn Nhà Xưởng UFO M3 200W Cho Xưởng May Và Nhà Máy - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 200W Cho Xưởng May Và Nhà Máy</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-100w-ung-dung-chieu-sang-xuong-nho/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-ufo-m3/den-xuong-ufo-m3-den-xuong-ufo-m3-200w/den-xuong-ufo-m3-den-xuong-ufo-m3-200w-1.jpg" alt="Đèn UFO M3 100W Ứng Dụng Chiếu Sáng Xưởng Nhỏ - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 100W Ứng Dụng Chiếu Sáng Xưởng Nhỏ</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-150w-dung-cho-nha-kho-va-xuong-lap-rap/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-50w/den-nha-xuong-m3-ufo-oem-philips-50w-2.jpg" alt="Đèn UFO M3 150W Dùng Cho Nhà Kho Và Xưởng Lắp Ráp - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 150W Dùng Cho Nhà Kho Và Xưởng Lắp Ráp</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-200w-chieu-sang-nha-may-co-khi/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-100w/den-nha-xuong-m3-ufo-oem-philips-100w-2.jpg" alt="Đèn UFO M3 200W Chiếu Sáng Nhà Máy Cơ Khí - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 200W Chiếu Sáng Nhà Máy Cơ Khí</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-led-ufo-m3-100w-cho-nha-xuong-tran-thap/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-150w/den-nha-xuong-m3-ufo-oem-philips-150w-2.jpg" alt="Đèn LED UFO M3 100W Cho Nhà Xưởng Trần Thấp - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED UFO M3 100W Cho Nhà Xưởng Trần Thấp</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-led-ufo-m3-150w-cho-nha-xuong-tran-trung-binh/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-200w/den-nha-xuong-m3-ufo-oem-philips-200w-2.jpg" alt="Đèn LED UFO M3 150W Cho Nhà Xưởng Trần Trung Bình - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED UFO M3 150W Cho Nhà Xưởng Trần Trung Bình</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-led-ufo-m3-200w-cho-nha-xuong-tran-cao/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-250w/den-nha-xuong-m3-ufo-oem-philips-250w-2.jpg" alt="Đèn LED UFO M3 200W Cho Nhà Xưởng Trần Cao - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED UFO M3 200W Cho Nhà Xưởng Trần Cao</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-100w-cho-kho-logistics/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-50w/den-xuong-m3-pl-50w-5.jpg" alt="Đèn Nhà Xưởng UFO M3 100W Cho Kho Logistics - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 100W Cho Kho Logistics</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-150w-cho-kho-van-va-trung-tam-phan-phoi/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-100w/den-xuong-m3-pl-100w-5.jpg" alt="Đèn Nhà Xưởng UFO M3 150W Cho Kho Vận Và Trung Tâm Phân Phối - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 150W Cho Kho Vận Và Trung Tâm Phân Phối</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-200w-cho-nha-may-cong-nghiep/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-150w/den-xuong-m3-pl-150w-5.jpg" alt="Đèn Nhà Xưởng UFO M3 200W Cho Nhà Máy Công Nghiệp - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 200W Cho Nhà Máy Công Nghiệp</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-100w-chieu-sang-xuong-go-va-xuong-noi-that/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-200w/den-xuong-m3-pl-200w-5.jpg" alt="Đèn UFO M3 100W Chiếu Sáng Xưởng Gỗ Và Xưởng Nội Thất - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 100W Chiếu Sáng Xưởng Gỗ Và Xưởng Nội Thất</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-150w-chieu-sang-xuong-co-khi-va-gia-cong-kim-loai/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-250w/den-xuong-m3-pl-250w-5.jpg" alt="Đèn UFO M3 150W Chiếu Sáng Xưởng Cơ Khí Và Gia Công Kim Loại - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 150W Chiếu Sáng Xưởng Cơ Khí Và Gia Công Kim Loại</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-200w-chieu-sang-nha-may-bao-bi-va-san-xuat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl-choa/den-xuong-m3-pl-choa-100w/den-xuong-m3-pl-choa-100w-dnxum3ntc-100-dx03s100-2.jpg" alt="Đèn UFO M3 200W Chiếu Sáng Nhà Máy Bao Bì Và Sản Xuất - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 200W Chiếu Sáng Nhà Máy Bao Bì Và Sản Xuất</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-100w-cho-xuong-san-xuat-thuc-pham/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl-choa/den-xuong-m3-pl-choa-150w/den-xuong-m3-pl-choa-150w-dnxum3ntc-150-2.jpg" alt="Đèn UFO M3 100W Cho Xưởng Sản Xuất Thực Phẩm - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 100W Cho Xưởng Sản Xuất Thực Phẩm</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-150w-cho-nha-xuong-may-mac/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl-choa/den-xuong-m3-pl-choa-200w/den-xuong-m3-pl-choa-200w-dnxum3ntc-200-dx03s200-1.jpg" alt="Đèn UFO M3 150W Cho Nhà Xưởng May Mặc - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 150W Cho Nhà Xưởng May Mặc</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-200w-cho-xuong-san-xuat-linh-kien/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-50w/den-xuong-mong-mg-2.jpg" alt="Đèn UFO M3 200W Cho Xưởng Sản Xuất Linh Kiện - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 200W Cho Xưởng Sản Xuất Linh Kiện</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-100w-chieu-sang-gara-o-to-va-trung-tam-bao-duong/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-100w/den-xuong-mong-mg-5.jpg" alt="Đèn UFO M3 100W Chiếu Sáng Gara Ô Tô Và Trung Tâm Bảo Dưỡng - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 100W Chiếu Sáng Gara Ô Tô Và Trung Tâm Bảo Dưỡng</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-150w-cho-showroom-va-khu-trung-bay-cong-nghiep/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-150w/den-xuong-mong-mg-1.jpg" alt="Đèn UFO M3 150W Cho Showroom Và Khu Trưng Bày Công Nghiệp - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 150W Cho Showroom Và Khu Trưng Bày Công Nghiệp</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-200w-chieu-sang-nha-thi-dau-va-khong-gian-rong/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-200w/den-xuong-mong-mg-10.jpg" alt="Đèn UFO M3 200W Chiếu Sáng Nhà Thi Đấu Và Không Gian Rộng - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 200W Chiếu Sáng Nhà Thi Đấu Và Không Gian Rộng</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-led-highbay-ufo-m3-100w-cho-nha-kho/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-ufo-m3/den-xuong-ufo-m3-den-xuong-m3-100w/den-xuong-ufo-m3-den-xuong-m3-100w-1.jpg" alt="Đèn LED Highbay UFO M3 100W Cho Nhà Kho - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Highbay UFO M3 100W Cho Nhà Kho</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-led-highbay-ufo-m3-150w-cho-nha-may-san-xuat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-ufo-m3/den-xuong-ufo-m3-den-xuong-ufo-m3-150w/den-xuong-ufo-m3-den-xuong-ufo-m3-150w-1.jpg" alt="Đèn LED Highbay UFO M3 150W Cho Nhà Máy Sản Xuất - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Highbay UFO M3 150W Cho Nhà Máy Sản Xuất</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-led-highbay-ufo-m3-200w-cho-nha-xuong-cong-nghiep/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-ufo-m3/den-xuong-ufo-m3-den-xuong-ufo-m3-200w/den-xuong-ufo-m3-den-xuong-ufo-m3-200w-1.jpg" alt="Đèn LED Highbay UFO M3 200W Cho Nhà Xưởng Công Nghiệp - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Highbay UFO M3 200W Cho Nhà Xưởng Công Nghiệp</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-100w-dung-chip-led-smd-2835/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-50w/den-nha-xuong-m3-ufo-oem-philips-50w-2.jpg" alt="Đèn UFO M3 100W Dùng Chip LED SMD 2835 - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 100W Dùng Chip LED SMD 2835</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-150w-chip-led-smd-2835-chieu-sang-cong-nghiep/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-100w/den-nha-xuong-m3-ufo-oem-philips-100w-2.jpg" alt="Đèn UFO M3 150W Chip LED SMD 2835 Chiếu Sáng Công Nghiệp - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 150W Chip LED SMD 2835 Chiếu Sáng Công Nghiệp</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-200w-smd-2835-cho-nha-xuong-va-nha-kho/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-150w/den-nha-xuong-m3-ufo-oem-philips-150w-2.jpg" alt="Đèn UFO M3 200W SMD 2835 Cho Nhà Xưởng Và Nhà Kho - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 200W SMD 2835 Cho Nhà Xưởng Và Nhà Kho</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-100w-tuy-chon-nguon-driver-done/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-200w/den-nha-xuong-m3-ufo-oem-philips-200w-2.jpg" alt="Đèn Nhà Xưởng UFO M3 100W Tùy Chọn Nguồn Driver DONE - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 100W Tùy Chọn Nguồn Driver DONE</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-150w-tuy-chon-nguon-driver-philips/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-250w/den-nha-xuong-m3-ufo-oem-philips-250w-2.jpg" alt="Đèn Nhà Xưởng UFO M3 150W Tùy Chọn Nguồn Driver Philips - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 150W Tùy Chọn Nguồn Driver Philips</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-200w-tuy-chon-nguon-driver-mean-well/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-50w/den-xuong-m3-pl-50w-5.jpg" alt="Đèn Nhà Xưởng UFO M3 200W Tùy Chọn Nguồn Driver Mean Well - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 200W Tùy Chọn Nguồn Driver Mean Well</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-100w-su-dung-nguon-driver-led-chat-luong/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-100w/den-xuong-m3-pl-100w-5.jpg" alt="Đèn UFO M3 100W Sử Dụng Nguồn Driver LED Chất Lượng - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 100W Sử Dụng Nguồn Driver LED Chất Lượng</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-150w-cau-hinh-chip-led-va-nguon-driver-theo-yeu-cau/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-150w/den-xuong-m3-pl-150w-5.jpg" alt="Đèn UFO M3 150W Cấu Hình Chip LED Và Nguồn Driver Theo Yêu Cầu - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 150W Cấu Hình Chip LED Và Nguồn Driver Theo Yêu Cầu</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-200w-lua-chon-nguon-philips-va-mean-well/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-200w/den-xuong-m3-pl-200w-5.jpg" alt="Đèn UFO M3 200W Lựa Chọn Nguồn Philips Và Mean Well - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 200W Lựa Chọn Nguồn Philips Và Mean Well</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-100w-dung-nguon-driver-inventronics/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-250w/den-xuong-m3-pl-250w-5.jpg" alt="Đèn UFO M3 100W Dùng Nguồn Driver Inventronics - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 100W Dùng Nguồn Driver Inventronics</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-150w-dung-nguon-driver-done-cho-nha-xuong/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-200w/den-xuong-m3-pl-200w-5.jpg" alt="Đèn UFO M3 150W Dùng Nguồn Driver DONE Cho Nhà Xưởng - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 150W Dùng Nguồn Driver DONE Cho Nhà Xưởng</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-200w-dung-nguon-driver-inventronics-cong-nghiep/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-250w/den-xuong-m3-pl-250w-5.jpg" alt="Đèn UFO M3 200W Dùng Nguồn Driver Inventronics Công Nghiệp - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 200W Dùng Nguồn Driver Inventronics Công Nghiệp</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-100w-anh-sang-6000k-cho-kho-hang/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl-choa/den-xuong-m3-pl-choa-100w/den-xuong-m3-pl-choa-100w-dnxum3ntc-100-dx03s100-2.jpg" alt="Đèn Nhà Xưởng UFO M3 100W Ánh Sáng 6000K Cho Kho Hàng - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 100W Ánh Sáng 6000K Cho Kho Hàng</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-150w-anh-sang-4000k-cho-xuong-san-xuat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl-choa/den-xuong-m3-pl-choa-150w/den-xuong-m3-pl-choa-150w-dnxum3ntc-150-2.jpg" alt="Đèn Nhà Xưởng UFO M3 150W Ánh Sáng 4000K Cho Xưởng Sản Xuất - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 150W Ánh Sáng 4000K Cho Xưởng Sản Xuất</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-200w-anh-sang-3000k-cho-khong-gian-cong-nghiep/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl-choa/den-xuong-m3-pl-choa-200w/den-xuong-m3-pl-choa-200w-dnxum3ntc-200-dx03s200-1.jpg" alt="Đèn Nhà Xưởng UFO M3 200W Ánh Sáng 3000K Cho Không Gian Công Nghiệp - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 200W Ánh Sáng 3000K Cho Không Gian Công Nghiệp</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-100w-anh-sang-trang-cho-khu-vuc-lam-viec/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-50w/den-xuong-mong-mg-2.jpg" alt="Đèn UFO M3 100W Ánh Sáng Trắng Cho Khu Vực Làm Việc - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 100W Ánh Sáng Trắng Cho Khu Vực Làm Việc</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-150w-anh-sang-trung-tinh-cho-nha-may/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-100w/den-xuong-mong-mg-5.jpg" alt="Đèn UFO M3 150W Ánh Sáng Trung Tính Cho Nhà Máy - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 150W Ánh Sáng Trung Tính Cho Nhà Máy</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-200w-anh-sang-vang-cho-khu-vuc-trung-bay/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-150w/den-xuong-mong-mg-1.jpg" alt="Đèn UFO M3 200W Ánh Sáng Vàng Cho Khu Vực Trưng Bày - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 200W Ánh Sáng Vàng Cho Khu Vực Trưng Bày</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-100w-chieu-sang-khu-vuc-dong-goi-hang-hoa/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-mong-mg/den-nha-xuong-mg-200w/den-xuong-mong-mg-10.jpg" alt="Đèn UFO M3 100W Chiếu Sáng Khu Vực Đóng Gói Hàng Hóa - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 100W Chiếu Sáng Khu Vực Đóng Gói Hàng Hóa</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-150w-chieu-sang-day-chuyen-san-xuat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-ufo-m3/den-xuong-ufo-m3-den-xuong-m3-100w/den-xuong-ufo-m3-den-xuong-m3-100w-1.jpg" alt="Đèn UFO M3 150W Chiếu Sáng Dây Chuyền Sản Xuất - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 150W Chiếu Sáng Dây Chuyền Sản Xuất</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-200w-chieu-sang-khu-vuc-lap-rap-may-moc/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-ufo-m3/den-xuong-ufo-m3-den-xuong-ufo-m3-150w/den-xuong-ufo-m3-den-xuong-ufo-m3-150w-1.jpg" alt="Đèn UFO M3 200W Chiếu Sáng Khu Vực Lắp Ráp Máy Móc - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 200W Chiếu Sáng Khu Vực Lắp Ráp Máy Móc</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-100w-lap-dat-treo-tran/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-ufo-m3/den-xuong-ufo-m3-den-xuong-ufo-m3-200w/den-xuong-ufo-m3-den-xuong-ufo-m3-200w-1.jpg" alt="Đèn Nhà Xưởng UFO M3 100W Lắp Đặt Treo Trần - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 100W Lắp Đặt Treo Trần</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-150w-huong-dan-lua-chon-theo-chieu-cao-tran/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-50w/den-nha-xuong-m3-ufo-oem-philips-50w-2.jpg" alt="Đèn Nhà Xưởng UFO M3 150W Hướng Dẫn Lựa Chọn Theo Chiều Cao Trần - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 150W Hướng Dẫn Lựa Chọn Theo Chiều Cao Trần</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-200w-tu-van-bo-tri-chieu-sang-nha-may/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-100w/den-nha-xuong-m3-ufo-oem-philips-100w-2.jpg" alt="Đèn Nhà Xưởng UFO M3 200W Tư Vấn Bố Trí Chiếu Sáng Nhà Máy - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 200W Tư Vấn Bố Trí Chiếu Sáng Nhà Máy</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-100w-giai-phap-chieu-sang-kho-dien-tich-nho/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-150w/den-nha-xuong-m3-ufo-oem-philips-150w-2.jpg" alt="Đèn UFO M3 100W Giải Pháp Chiếu Sáng Kho Diện Tích Nhỏ - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 100W Giải Pháp Chiếu Sáng Kho Diện Tích Nhỏ</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-150w-giai-phap-chieu-sang-nha-xuong-vua/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-200w/den-nha-xuong-m3-ufo-oem-philips-200w-2.jpg" alt="Đèn UFO M3 150W Giải Pháp Chiếu Sáng Nhà Xưởng Vừa - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 150W Giải Pháp Chiếu Sáng Nhà Xưởng Vừa</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-200w-giai-phap-chieu-sang-nha-xuong-dien-tich-lon/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-250w/den-nha-xuong-m3-ufo-oem-philips-250w-2.jpg" alt="Đèn UFO M3 200W Giải Pháp Chiếu Sáng Nhà Xưởng Diện Tích Lớn - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 200W Giải Pháp Chiếu Sáng Nhà Xưởng Diện Tích Lớn</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/so-sanh-den-nha-xuong-ufo-m3-100w-va-150w/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-50w/den-xuong-m3-pl-50w-5.jpg" alt="So Sánh Đèn Nhà Xưởng UFO M3 100W Và 150W - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">So Sánh Đèn Nhà Xưởng UFO M3 100W Và 150W</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/so-sanh-den-ufo-m3-150w-va-200w-theo-nhu-cau-su-dung/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-100w/den-xuong-m3-pl-100w-5.jpg" alt="So Sánh Đèn UFO M3 150W Và 200W Theo Nhu Cầu Sử Dụng - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">So Sánh Đèn UFO M3 150W Và 200W Theo Nhu Cầu Sử Dụng</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/nen-chon-den-ufo-m3-100w-150w-hay-200w-cho-nha-xuong/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-150w/den-xuong-m3-pl-150w-5.jpg" alt="Nên Chọn Đèn UFO M3 100W 150W Hay 200W Cho Nhà Xưởng - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nên Chọn Đèn UFO M3 100W 150W Hay 200W Cho Nhà Xưởng</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/tu-van-chon-cong-suat-den-ufo-m3-theo-chieu-cao-nha-xuong/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-200w/den-xuong-m3-pl-200w-5.jpg" alt="Tư Vấn Chọn Công Suất Đèn UFO M3 Theo Chiều Cao Nhà Xưởng - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Tư Vấn Chọn Công Suất Đèn UFO M3 Theo Chiều Cao Nhà Xưởng</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/cach-tinh-so-luong-den-ufo-m3-100w-cho-nha-kho/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-250w/den-xuong-m3-pl-250w-5.jpg" alt="Cách Tính Số Lượng Đèn UFO M3 100W Cho Nhà Kho - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Cách Tính Số Lượng Đèn UFO M3 100W Cho Nhà Kho</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/cach-bo-tri-den-ufo-m3-150w-trong-nha-xuong-san-xuat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-50w/den-nha-xuong-m3-ufo-oem-philips-50w-2.jpg" alt="Cách Bố Trí Đèn UFO M3 150W Trong Nhà Xưởng Sản Xuất - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Cách Bố Trí Đèn UFO M3 150W Trong Nhà Xưởng Sản Xuất</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/tinh-so-luong-den-ufo-m3-200w-cho-nha-may-tran-cao/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-100w/den-nha-xuong-m3-ufo-oem-philips-100w-2.jpg" alt="Tính Số Lượng Đèn UFO M3 200W Cho Nhà Máy Trần Cao - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Tính Số Lượng Đèn UFO M3 200W Cho Nhà Máy Trần Cao</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/huong-dan-lap-dat-den-nha-xuong-ufo-m3-100w-an-toan/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-150w/den-nha-xuong-m3-ufo-oem-philips-150w-2.jpg" alt="Hướng Dẫn Lắp Đặt Đèn Nhà Xưởng UFO M3 100W An Toàn - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Hướng Dẫn Lắp Đặt Đèn Nhà Xưởng UFO M3 100W An Toàn</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/huong-dan-treo-den-ufo-m3-150w-cho-kho-hang/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-200w/den-nha-xuong-m3-ufo-oem-philips-200w-2.jpg" alt="Hướng Dẫn Treo Đèn UFO M3 150W Cho Kho Hàng - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Hướng Dẫn Treo Đèn UFO M3 150W Cho Kho Hàng</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/luu-y-khi-lap-den-ufo-m3-200w-trong-nha-xuong/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-250w/den-nha-xuong-m3-ufo-oem-philips-250w-2.jpg" alt="Lưu Ý Khi Lắp Đèn UFO M3 200W Trong Nhà Xưởng - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Lưu Ý Khi Lắp Đèn UFO M3 200W Trong Nhà Xưởng</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-100w-thay-the-den-highbay-cu/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-50w/den-xuong-m3-pl-50w-5.jpg" alt="Đèn Nhà Xưởng UFO M3 100W Thay Thế Đèn Highbay Cũ - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 100W Thay Thế Đèn Highbay Cũ</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-150w-nang-cap-he-thong-chieu-sang/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-100w/den-xuong-m3-pl-100w-5.jpg" alt="Đèn Nhà Xưởng UFO M3 150W Nâng Cấp Hệ Thống Chiếu Sáng - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 150W Nâng Cấp Hệ Thống Chiếu Sáng</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-200w-thay-the-den-cong-nghiep-cong-suat-lon/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-150w/den-xuong-m3-pl-150w-5.jpg" alt="Đèn Nhà Xưởng UFO M3 200W Thay Thế Đèn Công Nghiệp Công Suất Lớn - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 200W Thay Thế Đèn Công Nghiệp Công Suất Lớn</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/sua-den-nha-xuong-ufo-m3-100w-khong-sang-kiem-tra-nguon-driver/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-200w/den-xuong-m3-pl-200w-5.jpg" alt="Sửa Đèn Nhà Xưởng UFO M3 100W Không Sáng Kiểm Tra Nguồn Driver - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Sửa Đèn Nhà Xưởng UFO M3 100W Không Sáng Kiểm Tra Nguồn Driver</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/sua-den-ufo-m3-150w-bi-nhap-nhay-kiem-tra-chip-led-va-driver/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-250w/den-xuong-m3-pl-250w-5.jpg" alt="Sửa Đèn UFO M3 150W Bị Nhấp Nháy Kiểm Tra Chip LED Và Driver - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Sửa Đèn UFO M3 150W Bị Nhấp Nháy Kiểm Tra Chip LED Và Driver</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/sua-den-ufo-m3-200w-khong-len-sang-kiem-tra-bo-nguon/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-50w/den-nha-xuong-m3-ufo-oem-philips-50w-2.jpg" alt="Sửa Đèn UFO M3 200W Không Lên Sáng Kiểm Tra Bộ Nguồn - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Sửa Đèn UFO M3 200W Không Lên Sáng Kiểm Tra Bộ Nguồn</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/thay-nguon-driver-den-nha-xuong-ufo-m3-100w/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-100w/den-nha-xuong-m3-ufo-oem-philips-100w-2.jpg" alt="Thay Nguồn Driver Đèn Nhà Xưởng UFO M3 100W - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Thay Nguồn Driver Đèn Nhà Xưởng UFO M3 100W</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/thay-nguon-driver-den-nha-xuong-ufo-m3-150w/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-150w/den-nha-xuong-m3-ufo-oem-philips-150w-2.jpg" alt="Thay Nguồn Driver Đèn Nhà Xưởng UFO M3 150W - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Thay Nguồn Driver Đèn Nhà Xưởng UFO M3 150W</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/thay-nguon-driver-den-nha-xuong-ufo-m3-200w/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-200w/den-nha-xuong-m3-ufo-oem-philips-200w-2.jpg" alt="Thay Nguồn Driver Đèn Nhà Xưởng UFO M3 200W - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Thay Nguồn Driver Đèn Nhà Xưởng UFO M3 200W</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/kiem-tra-chip-led-smd-2835-khi-den-ufo-m3-bi-toi/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-250w/den-nha-xuong-m3-ufo-oem-philips-250w-2.jpg" alt="Kiểm Tra Chip LED SMD 2835 Khi Đèn UFO M3 Bị Tối - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Kiểm Tra Chip LED SMD 2835 Khi Đèn UFO M3 Bị Tối</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/bao-tri-den-nha-xuong-ufo-m3-100w-150w-200w/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-50w/den-xuong-m3-pl-50w-5.jpg" alt="Bảo Trì Đèn Nhà Xưởng UFO M3 100W 150W 200W - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Bảo Trì Đèn Nhà Xưởng UFO M3 100W 150W 200W</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-100w-san-sang-tu-van-lap-dat-tai-thanh-dat-led/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-100w/den-xuong-m3-pl-100w-5.jpg" alt="Đèn Nhà Xưởng UFO M3 100W Sẵn Sàng Tư Vấn Lắp Đặt Tại Thành Đạt LED - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 100W Sẵn Sàng Tư Vấn Lắp Đặt Tại Thành Đạt LED</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-150w-phan-phoi-va-lap-rap-boi-thanh-dat-led/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-150w/den-xuong-m3-pl-150w-5.jpg" alt="Đèn Nhà Xưởng UFO M3 150W Phân Phối Và Lắp Ráp Bởi Thành Đạt LED - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 150W Phân Phối Và Lắp Ráp Bởi Thành Đạt LED</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-200w-tu-van-cau-hinh-theo-cong-trinh/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-200w/den-xuong-m3-pl-200w-5.jpg" alt="Đèn Nhà Xưởng UFO M3 200W Tư Vấn Cấu Hình Theo Công Trình - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 200W Tư Vấn Cấu Hình Theo Công Trình</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-led-ufo-m3-100w-150w-200w-san-xuat-va-lap-rap-tai-viet-nam/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-xuong-m3-pl/den-xuong-m3-pl-250w/den-xuong-m3-pl-250w-5.jpg" alt="Đèn LED UFO M3 100W 150W 200W Sản Xuất Và Lắp Ráp Tại Việt Nam - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED UFO M3 100W 150W 200W Sản Xuất Và Lắp Ráp Tại Việt Nam</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/mua-den-nha-xuong-ufo-m3-100w-o-dau-gia-tot/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-50w/den-nha-xuong-m3-ufo-oem-philips-50w-2.jpg" alt="Mua Đèn Nhà Xưởng UFO M3 100W Ở Đâu Giá Tốt - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Mua Đèn Nhà Xưởng UFO M3 100W Ở Đâu Giá Tốt</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/mua-den-nha-xuong-ufo-m3-150w-cho-nha-may-va-kho-hang/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-100w/den-nha-xuong-m3-ufo-oem-philips-100w-2.jpg" alt="Mua Đèn Nhà Xưởng UFO M3 150W Cho Nhà Máy Và Kho Hàng - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Mua Đèn Nhà Xưởng UFO M3 150W Cho Nhà Máy Và Kho Hàng</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/mua-den-nha-xuong-ufo-m3-200w-tai-thanh-dat-led/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-150w/den-nha-xuong-m3-ufo-oem-philips-150w-2.jpg" alt="Mua Đèn Nhà Xưởng UFO M3 200W Tại Thành Đạt LED - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Mua Đèn Nhà Xưởng UFO M3 200W Tại Thành Đạt LED</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-ufo-m3-100w-150w-200w-tu-van-chip-led-va-nguon-driver/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-200w/den-nha-xuong-m3-ufo-oem-philips-200w-2.jpg" alt="Đèn UFO M3 100W 150W 200W Tư Vấn Chip LED Và Nguồn Driver - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn UFO M3 100W 150W 200W Tư Vấn Chip LED Và Nguồn Driver</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a>
+  <a class="product-card" href="/san-pham/den-nha-xuong-ufo-m3-thanh-dat-led-giai-phap-chieu-sang-cong-nghiep/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
+    <img src="https://img.thanhdatshop.com/den-nha-xuong/den-nha-xuong-m3-ufo-oem-philips/den-nha-xuong-m3-ufo-oem-philips-250w/den-nha-xuong-m3-ufo-oem-philips-250w-2.jpg" alt="Đèn Nhà Xưởng UFO M3 Thành Đạt LED Giải Pháp Chiếu Sáng Công Nghiệp - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Nhà Xưởng UFO M3 Thành Đạt LED Giải Pháp Chiếu Sáng Công Nghiệp</h3>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
+      <span style="color:#d32f2f; font-weight:800; font-size:16px;">Liên hệ báo giá sỉ</span>
+      <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
+    </div>
+  </a></div><button class="load-more" data-load-more="categoryGrid" type="button">Xem thêm sản phẩm</button>
+  
 </div>
 
   <footer class="site-footer" style="background:#0f172a; color:#cbd5e1; padding:40px 20px 30px; font-size:14px; margin-top:40px;">
@@ -588,6 +1293,7 @@
         <p style="margin-bottom:6px;">Tư vấn kỹ thuật 24/7</p>
       </div>
     </div>
+    <script src="/assets/site.js?v=v2-2026-12-15-v3" defer></script>
     <div style="border-top:1px solid rgba(255,255,255,0.1); padding-top:20px; text-align:center;">
       <p>© 2026 Đèn Nhà Xưởng Thành Đạt. All rights reserved.</p>
     </div>
