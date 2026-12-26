@@ -1,8 +1,8 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://dennhaxuong.thanhdatled.com/sitemap.xml
-
 Disallow: /backup/
 Disallow: /admin/
 Disallow: /wp-admin/
+Disallow: /wp-login.php
+
+Sitemap: https://dennhaxuong.thanhdatled.com/sitemap.xml
