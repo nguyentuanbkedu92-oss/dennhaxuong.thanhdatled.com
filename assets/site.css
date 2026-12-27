@@ -187,4 +187,33 @@ figure img{object-fit:contain}
 .dnx-hero img{object-fit:contain!important;background:#fff}
 .category-card{min-width:0}
 @media(max-width:768px){.dnx-rel-card img{height:128px!important}.dnx-rel-card{padding:10px!important}.dnx-rel-card .t{font-size:15px!important}.dnx-rel-card .p{font-size:16px!important}}
+
+/* toi uu mobile 26/12/2026 toi: anh chinh gon, H1/caption gon, gia som */
+.tdl-gallery figure{margin:0!important}
+.tdl-gallery img,.product-gallery>img#mainImage,.product-gallery>figure img{width:100%!important;height:520px!important;object-fit:contain!important;background:#fff!important;display:block!important;margin:0 auto!important;border-radius:12px}
+.gallery-thumbs,.thumbnails,.thumb-list,.tdl-thumbs{display:grid!important;grid-template-columns:repeat(4,1fr)!important;gap:8px!important;margin-top:10px!important}
+.gallery-thumbs img,.thumbnails img,.thumb-list img,.tdl-thumbs img{width:100%!important;height:72px!important;aspect-ratio:auto!important;object-fit:contain!important;background:#fff!important;border:1px solid #e2e8f0;border-radius:8px;cursor:pointer}
+.tdl-gallery figcaption,.dnx-caption,.dnx-hero figcaption,figure figcaption{font-size:13px!important;line-height:1.45!important;color:#64748b!important;text-align:center;margin:6px 4px 0!important}
+.breadcrumb,.tdl-crumb{font-size:14px;line-height:1.5}
+.tdl-price,.price-box,.dnx-price{font-size:26px!important;font-weight:800;color:#d32f2f;margin:8px 0!important;white-space:nowrap}
+.tdl-meta,.dnx-sku{font-size:14px!important;margin:4px 0!important}
+.dnx-hero img,.article-hero img{width:100%!important;height:480px!important;max-height:480px!important;object-fit:contain!important;background:#fff!important;display:block!important;margin:0 auto!important}
+.seo-figure{margin:18px 0!important;text-align:center}
+.seo-figure img,.article-body img,main article img{width:auto!important;max-width:100%!important;height:auto!important;max-height:440px!important;aspect-ratio:auto!important;object-fit:contain!important;background:#fff!important;display:block!important;margin:0 auto!important;border-radius:12px}
+.tdl-card div>a,.tdl-card>a,.product-card h3 a,.article-card h3 a,.dnx-rel-card .t a{color:#102a43!important;text-decoration:none!important;font-weight:600}
+@media(max-width:768px){
+  h1,.hero h1,.product-info h1,.article-title{font-size:23px!important;line-height:1.32!important;margin:10px 0 6px!important}
+  .tdl-gallery img,.product-gallery>img#mainImage,.product-gallery>figure img{height:360px!important}
+  .gallery-thumbs img,.thumbnails img,.thumb-list img,.tdl-thumbs img{height:60px!important}
+  .dnx-hero img,.article-hero img{height:320px!important;max-height:320px!important}
+  .seo-figure img,.article-body img,main article img{max-height:340px!important}
+  .breadcrumb,.tdl-crumb{font-size:13.5px!important;margin-top:10px!important;padding:0 12px!important}
+  .tdl-main{padding:14px 12px!important;margin:10px!important}
+  .container{padding:12px!important}
+  main{padding:12px!important}
+  .product-detail-layout{padding:14px!important;gap:14px!important}
+  .tdl-prod{gap:14px!important}
+  .tdl-price,.price-box,.dnx-price{font-size:22px!important;margin:6px 0!important}
+  .tdl-answer,.short-desc{font-size:15px!important;line-height:1.6!important}
+}
 /* tdl-v3-patch:end */
